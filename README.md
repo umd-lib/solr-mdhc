@@ -28,7 +28,7 @@ To run the freshly built Docker container on port 8983:
 To build for deployment:
 
 ```bash
-> docker buildx build . --builder=kube -t docker.lib.umd.edu/solr-mdhc:VERSION --push
+> docker buildx build . --builder=kube -t docker.lib.umd.edu/solr-mdhc:latest --push
 ```
 
 ## License
